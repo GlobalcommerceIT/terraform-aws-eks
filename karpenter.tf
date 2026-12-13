@@ -153,7 +153,7 @@ resource "kubectl_manifest" "karpenter_ec2nodeclass_default" {
   spec:
     amiFamily: AL2023
     amiSelectorTerms:
-    - alias: al2023@v20260304
+    - alias: al2023@v20261210
     role: ${module.eks_managed_node_group["initial"].iam_role_name} 
     #initial-eks-node-group-20240726182942751700000002
     # SGs atachadas a las instancias ec2, tomados por discover de tag
